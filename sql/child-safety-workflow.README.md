@@ -52,7 +52,7 @@ sessions and intercepted API responses. It never files a real report or writes
 production data. Start the server with `npm run dev -- --port 3108` first.
 
 UI references: existing Moderation components are the primary design target.
-Refero's shadcn style (c14c0a94-1037-449e-bf5b-4cb972656ac7) informs neutral borders,
+The shadcn style informs neutral borders,
 compact sans-serif controls and semantic-only destructive red; Zendesk ticket
 detail (fb1fb436-92ff-4d64-b2d2-624cc06b4911) informs the case list/detail/activity
 hierarchy. Existing admin tokens and controls are reused; no new palette or media.
